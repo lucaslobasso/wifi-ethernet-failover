@@ -78,7 +78,9 @@ All optional. The adapters are found automatically; name them only when you have
 
 ## How it looks
 
-`.\failover.ps1 status` after `enable`, with the cable in:
+![failover.ps1 status: policy set to 0, metrics 10 and 50, Wi-Fi carrying traffic](docs/status.png)
+
+`.\failover.ps1 status` after `enable`. In the picture the cable is out; with it in, the output looks like this:
 
 ```text
 wifi-ethernet-failover 1.0.0
@@ -97,7 +99,7 @@ Wi-Fi                       50        Disabled
 Internet traffic currently goes over: Ethernet
 ```
 
-Pull the cable and the last line changes to `Wi-Fi`.
+Pull the cable and the last line changes to `Wi-Fi`. The picture is regenerated with `python docs/render-status.py` (read-only: it only runs `status`).
 
 ## Update
 
